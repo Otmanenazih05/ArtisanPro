@@ -1,0 +1,419 @@
+Here is the complete project details text. Copy it exactly and create your PDF from it.
+
+***
+
+```
+ARTISANPRO — PROJECT DETAILS DOCUMENT
+For Development Reference
+CMC Beni Mellal — Developpement Digital
+Team: Othmane Nazih, Ilyas Assasse, Amine Abdelli, Ayoub El Kaouye
+
+════════════════════════════════════════════
+1. PROJECT OVERVIEW
+════════════════════════════════════════════
+
+ArtisanPro is a web platform designed to digitize the daily operations
+of Moroccan craftsmen and manual workers. It allows artisans to manage
+their clients, projects, credit sales, and tool marketplace — all in
+one place.
+
+The platform solves 4 main problems:
+- Artisans manage clients and projects manually in notebooks
+- No way to track project progress digitally
+- Credit sales are informal with no payment schedule tracking
+- Artisans have zero online visibility for selling tools
+
+Tech Stack:
+- Frontend: React (Vite), Tailwind CSS, React Redux + Redux Toolkit
+- Backend (future): Laravel + MySQL
+- Routing: React Router (BrowserRouter, Routes, Route, Link only)
+- State Management: Redux Toolkit (authSlice)
+- Data (current): Mock JSON files + Promise-based service layer
+
+════════════════════════════════════════════
+2. USER ROLES
+════════════════════════════════════════════
+
+The system has 3 user roles:
+
+ARTISAN:
+- A craftsman (electrician, plumber, carpenter, painter, mason, etc.)
+- Can create and manage projects for clients
+- Can publish tools for sale on the marketplace
+- Can record credit sales and track payment schedules
+- Must be validated by Admin before gaining full access
+- Fields: nom, email, telephone, specialite, biographie, photoProfi,
+  nombreProjets, statut
+
+CLIENT:
+- A person or company hiring artisans
+- Can view projects assigned to them
+- Can browse and contact sellers on the marketplace
+- Can view their credit payment schedule
+- Registers directly without admin validation
+- Fields: nom, email, telephone, adresse, entreprise
+
+ADMIN:
+- Platform administrator
+- Reviews and validates or rejects artisan registrations
+- Moderates content
+- Has a separate dashboard with system overview
+- Fields: nom, email, role
+
+════════════════════════════════════════════
+3. DESIGN SYSTEM
+════════════════════════════════════════════
+
+COLOR PALETTE:
+- Primary (deep teal): #1B6B72
+- Primary Light: #E8F4F5
+- Accent (amber-orange): #E07B39
+- Accent Light: #FDF0E8
+- Background (warm off-white): #F5F4F0
+- Surface (cards): #FFFFFF
+- Border: #E4E2DC
+- Text Primary: #1A1A18
+- Text Secondary: #6B6B63
+- Text Muted: #A8A89E
+- Success (green): #2D7D4F
+- Warning (amber): #C68A15
+- Danger (red): #C0392B
+- Dark Background: #1A2E2F
+
+TYPOGRAPHY:
+- Font: Plus Jakarta Sans (Google Font)
+- H1: 32px Bold
+- H2: 24px SemiBold
+- H3: 18px SemiBold
+- Body: 14px Regular
+- Small: 12px Regular
+- Button: 14px SemiBold
+
+SHAPE AND SPACING:
+- Card border radius: 12px
+- Input and button radius: 8px
+- Badge radius: 20px
+- Card shadow: 0 1px 3px rgba(0,0,0,0.06), 0 4px 12px rgba(0,0,0,0.04)
+- Sidebar width: 260px (fixed left)
+- Content padding: 32px
+- Card gap: 20px
+
+SHARED LAYOUT (all authenticated pages):
+- Fixed sidebar on the left (260px)
+- Topbar at the top (64px height)
+- Main content area: right of sidebar, below topbar
+- Page background: #F5F4F0
+
+STATUS BADGE COLORS:
+- En cours: teal text + teal 10% background
+- Termine: green text + green 10% background
+- En retard: red text + red 10% background
+- En attente: amber text + amber 10% background
+- Publie: teal chip
+- Archive: grey chip
+
+════════════════════════════════════════════
+4. FOLDER STRUCTURE
+════════════════════════════════════════════
+
+src/
+├── assets/
+├── components/
+│   ├── layout/
+│   │   ├── Sidebar.jsx
+│   │   ├── Topbar.jsx
+│   │   └── Footer.jsx
+│   ├── ui/
+│   │   ├── Button.jsx
+│   │   ├── Card.jsx
+│   │   ├── Badge.jsx
+│   │   ├── Input.jsx
+│   │   ├── StatCard.jsx
+│   │   ├── ProgressBar.jsx
+│   │   └── StatusBadge.jsx
+│   └── PrivateRoute.jsx
+├── store/
+│   ├── index.js
+│   └── authSlice.js
+├── data/
+│   ├── users.json
+│   ├── projects.json
+│   ├── tools.json
+│   ├── credits.json
+│   ├── messages.json
+│   └── notifications.json
+├── pages/
+│   ├── Landing.jsx
+│   ├── auth/
+│   │   ├── Login.jsx
+│   │   └── Register.jsx
+│   ├── dashboard/
+│   │   ├── ArtisanDashboard.jsx
+│   │   └── ClientDashboard.jsx
+│   ├── profile/
+│   │   └── Profile.jsx
+│   ├── projects/
+│   │   ├── ProjectsList.jsx
+│   │   ├── ProjectDetail.jsx
+│   │   ├── CreateProject.jsx
+│   │   └── StageManager.jsx
+│   ├── marketplace/
+│   │   ├── Marketplace.jsx
+│   │   ├── ToolDetail.jsx
+│   │   ├── PublishTool.jsx
+│   │   └── MyListings.jsx
+│   ├── credits/
+│   │   ├── CreditList.jsx
+│   │   ├── CreditDetail.jsx
+│   │   └── RegisterCredit.jsx
+│   ├── messaging/
+│   │   └── Messaging.jsx
+│   ├── notifications/
+│   │   └── Notifications.jsx
+│   └── admin/
+│       ├── AdminDashboard.jsx
+│       └── ArtisanValidation.jsx
+├── router/
+│   └── AppRouter.jsx
+└── services/
+    ├── authService.js
+    ├── projectService.js
+    ├── marketplaceService.js
+    ├── creditService.js
+    └── messageService.js
+
+════════════════════════════════════════════
+5. REDUX STORE STRUCTURE
+════════════════════════════════════════════
+
+Store location: src/store/index.js
+Slices: authSlice only (for now)
+
+authSlice state:
+{
+  currentUser: null or user object,
+  userRole: null or 'artisan' or 'client' or 'admin',
+  isAuthenticated: false or true,
+  loading: false or true
+}
+
+authSlice actions:
+- setUser(user): sets currentUser, userRole, isAuthenticated = true
+- logout(): clears everything back to null/false
+- setLoading(boolean): sets loading state
+
+How components use Redux:
+- Read state: useSelector((state) => state.auth.currentUser)
+- Dispatch actions: useDispatch() then dispatch(setUser(user))
+
+════════════════════════════════════════════
+6. ROUTING STRUCTURE
+════════════════════════════════════════════
+
+All routes defined in src/router/AppRouter.jsx.
+Use ONLY: BrowserRouter, Routes, Route, Link.
+No Navigate, no Outlet, no useNavigate, no createBrowserRouter.
+
+ROUTE TABLE:
+/ ..................... Landing (public)
+/login ................. Login (public)
+/register .............. Register (public)
+/dashboard ............. DashboardRouter (renders different dashboard
+                         based on userRole from Redux)
+/profile ............... Profile
+/projects .............. ProjectsList
+/projects/create ....... CreateProject
+/projects/:id .......... ProjectDetail
+/projects/:id/stages ... StageManager
+/marketplace ........... Marketplace
+/marketplace/publish ... PublishTool
+/marketplace/my-listings MyListings
+/marketplace/:id ....... ToolDetail
+/credits ............... CreditList
+/credits/create ........ RegisterCredit
+/credits/:id ........... CreditDetail
+/messages .............. Messaging
+/notifications ......... Notifications
+/admin ................. AdminDashboard
+/admin/validations ..... ArtisanValidation
+
+IMPORTANT: Define /marketplace/publish and /marketplace/my-listings
+BEFORE /marketplace/:id. Same for /projects/create before /projects/:id.
+
+════════════════════════════════════════════
+7. SERVICE LAYER ARCHITECTURE
+════════════════════════════════════════════
+
+All service files are in src/services/.
+Every function returns Promise.resolve(data) right now.
+When Laravel backend is ready, only these files change —
+every page that calls them stays exactly the same.
+
+authService.js functions:
+- loginUser(email, password)
+- registerUser(userData)
+- getCurrentUser()
+
+projectService.js functions:
+- getProjects(artisanId)
+- getProjectById(id)
+- createProject(data)
+- updateProject(id, data)
+
+marketplaceService.js functions:
+- getTools()
+- getToolById(id)
+- publishTool(data)
+- getMyListings(artisanId)
+- archiveTool(id)
+
+creditService.js functions:
+- getCredits(artisanId)
+- getCreditById(id)
+- createCredit(data)
+- markEcheancePaid(creditId, echeanceId)
+
+messageService.js functions:
+- getConversations(userId)
+- getMessages(conversationId)
+- sendMessage(conversationId, message)
+
+════════════════════════════════════════════
+8. PAGES — COMPLETE BREAKDOWN
+════════════════════════════════════════════
+
+--------------------------------------------
+P1 — LANDING PAGE
+Route: /
+Access: Public (no login required)
+Layout: Public navbar + footer, no sidebar
+--------------------------------------------
+A full marketing page to attract and convert visitors.
+
+Sections:
+NAVBAR: Logo (teal icon + ArtisanPro text) + Connexion link + 
+S'inscrire button. White, sticky, 70px.
+
+HERO: 2-column layout (60/40).
+Left: pill chip label, H1 headline, subtitle, 2 CTA buttons
+(Je suis Artisan primary + Je suis Client secondary), 
+3 trust badges (Gratuit, Securise, Sans installation).
+Right: floating dashboard preview card mockup slightly tilted.
+
+PROBLEMS: 4 cards — Gestion manuelle, Suivi chaotique,
+Credit informel, Pas de visibilite.
+
+FEATURES: Dark background section. 3x2 grid of feature cards:
+Gestion Projets, Marketplace Outils, Suivi Credits,
+Messagerie, Notifications, Tableau de bord.
+
+HOW IT WORKS: 3 numbered steps with connecting dashed line.
+Step 1: Creer un compte.
+Step 2: Configurer votre profil.
+Step 3: Gerer vos activites.
+
+BENEFITS BY ROLE: 3 columns — Artisan (highlighted), Client, Admin.
+
+FOOTER: Dark bg, logo, 3 link columns, copyright, CMC Beni Mellal.
+
+--------------------------------------------
+P2 — LOGIN PAGE
+Route: /login
+Access: Public
+Layout: Split, no sidebar
+--------------------------------------------
+Left panel (60%): dark teal gradient, white logo, tagline, 
+3 feature highlights at bottom.
+Right panel (40%): white, centered form.
+Fields: Email, Mot de passe (with eye toggle).
+Extras: Se souvenir checkbox, Mot de passe oublie link.
+Button: Se connecter (primary, full width).
+On submit: call loginUser() from authService, dispatch setUser()
+to Redux, redirect to /dashboard via Link logic.
+On fail: show inline error message below the button.
+Link to /register at bottom.
+
+--------------------------------------------
+P3 — REGISTER PAGE
+Route: /register
+Access: Public
+Layout: Centered card, no sidebar
+--------------------------------------------
+Step 1 — Role selection:
+Two large cards: Je suis Artisan / Je suis Client.
+Selected card: teal 2px border + teal check badge top-right.
+
+Step 2 — Form:
+Progress indicator at top (Step 1 done, Step 2 active).
+Common fields: Nom complet, Email, Telephone, Mot de passe,
+Confirmer mot de passe.
+If Artisan: add Specialite dropdown + Biographie textarea.
+If Client: add Adresse + Entreprise.
+Button: Creer mon compte (primary, full width).
+On Artisan submit: show success screen
+"Votre compte est en attente de validation par l'administrateur".
+On Client submit: redirect to /dashboard.
+
+--------------------------------------------
+P4 — ARTISAN DASHBOARD
+Route: /dashboard (when userRole === 'artisan')
+Access: Artisan only
+Layout: Sidebar + Topbar
+--------------------------------------------
+Data: call getProjects(artisanId) and getCredits(artisanId) on mount.
+
+WELCOME BANNER: Full-width gradient card (teal to dark teal).
+White text: Bonjour [nom] + specialite badge.
+Right: large avatar + Voir mon profil link.
+Bottom: 3 stat pills (Projets actifs, Credits en cours, Messages).
+
+STATS ROW: 4 StatCards:
+Total Projets (teal), Projets en cours (blue),
+Credits actifs (amber), Messages non lus (purple).
+
+MIDDLE ROW (2 columns 60/40):
+Left — Projets Recents card:
+3 project rows: colored left border by status + project name
++ client name + thin progress bar + status badge + date.
+Voir tout link top-right.
+Right — Prochaines Echeances card:
+3 payment rows: client avatar + name + bold teal amount
++ amber date pill. Voir tout link bottom.
+
+BOTTOM ROW (3 columns):
+Left — Actions Rapides card:
+3 buttons: Creer un projet (primary), Publier un outil (secondary),
+Nouveau credit (accent orange).
+Middle — Notifications Recentes card:
+3 notification rows with colored type icon + text + time + unread dot.
+Right — Apercu Marketplace card:
+2 compact tool cards + Voir la marketplace link.
+
+--------------------------------------------
+P5 — CLIENT DASHBOARD
+Route: /dashboard (when userRole === 'client')
+Access: Client only
+Layout: Sidebar + Topbar
+--------------------------------------------
+Data: call getProjects filtered by clientId on mount.
+
+WELCOME BANNER: Same gradient style. Bonjour [nom] + entreprise badge.
+
+STATS ROW: 4 StatCards:
+Projets actifs (teal), Messages non lus (purple),
+Artisans (green), Paiements en attente (amber).
+
+MAIN AREA (2 columns 65/35):
+Left — Mes Projets Actifs:
+3 project cards each with: colored top border, project name,
+artisan name + avatar, progress bar with %, status badge,
+dateFin, Voir details button.
+Right column (2 stacked cards):
+Mes Artisans: 3 rows (avatar + name + specialite + Contacter button).
+Messages Recents: 2 rows (avatar + name + preview + timestamp).
+
+BOTTOM: Full-width marketplace banner card with teal gradient
+and Parcourir la marketplace button.
+
+--------------------------------------------
+P6 

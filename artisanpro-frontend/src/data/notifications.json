@@ -1,0 +1,74 @@
+[
+  {
+    "id": "n1",
+    "userId": "u1",
+    "type": "paiement",
+    "contenu": "Paiement reçu pour \"Table Zellige\" — 4 500 DH",
+    "dateCreation": "2024-10-01T10:00:00",
+    "estLue": false,
+    "urlAction": "/credits/cr1"
+  },
+  {
+    "id": "n2",
+    "userId": "u1",
+    "type": "projet",
+    "contenu": "Nouveau document ajouté au projet \"Porte Riad\"",
+    "dateCreation": "2024-10-09T08:30:00",
+    "estLue": false,
+    "urlAction": "/projects/p2"
+  },
+  {
+    "id": "n3",
+    "userId": "u1",
+    "type": "message",
+    "contenu": "Nouveau message de Karim Bennis",
+    "dateCreation": "2024-10-08T17:00:00",
+    "estLue": true,
+    "urlAction": "/messages"
+  },
+  {
+    "id": "n4",
+    "userId": "u1",
+    "type": "paiement",
+    "contenu": "Échéance à venir le 15 Oct — Porte Riad (4 250 DH)",
+    "dateCreation": "2024-10-08T09:00:00",
+    "estLue": false,
+    "urlAction": "/credits/cr2"
+  },
+  {
+    "id": "n5",
+    "userId": "u2",
+    "type": "projet",
+    "contenu": "Nouvelle étape validée sur \"Rénovation Villa Anfa\"",
+    "dateCreation": "2024-10-07T14:00:00",
+    "estLue": true,
+    "urlAction": "/projects/p4"
+  },
+  {
+    "id": "n6",
+    "userId": "u3",
+    "type": "paiement",
+    "contenu": "Rappel: paiement dû le 01 Nov — Plomberie Villa Anfa",
+    "dateCreation": "2024-10-09T09:00:00",
+    "estLue": false,
+    "urlAction": "/credits/cr4"
+  },
+  {
+    "id": "n7",
+    "userId": "u3",
+    "type": "projet",
+    "contenu": "Projet \"Installation Solaire Riad\" — nouvelle mise à jour",
+    "dateCreation": "2024-10-06T11:00:00",
+    "estLue": true,
+    "urlAction": "/projects/p5"
+  },
+  {
+    "id": "n8",
+    "userId": "u6",
+    "type": "projet",
+    "contenu": "Nouveau artisan en attente de validation: Sara El Idrissi",
+    "dateCreation": "2024-10-09T10:00:00",
+    "estLue": false,
+    "urlAction": "/admin/validations"
+  }
+]

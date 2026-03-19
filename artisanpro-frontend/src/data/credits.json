@@ -1,0 +1,85 @@
+[
+  {
+    "id": "cr1",
+    "artisanId": "u1",
+    "clientId": "u3",
+    "outilNom": "Table Zellige Custom",
+    "montant": 18000,
+    "duree": 4,
+    "dateDebut": "2024-09-01",
+    "dateFin": "2025-01-01",
+    "statut": "En cours",
+    "soldeRestant": 13500,
+    "echeances": [
+      { "id": "ec1", "mois": 1, "montant": 4500, "dateEcheance": "2024-10-01", "statut": "Paye" },
+      { "id": "ec2", "mois": 2, "montant": 4500, "dateEcheance": "2024-11-01", "statut": "En attente" },
+      { "id": "ec3", "mois": 3, "montant": 4500, "dateEcheance": "2024-12-01", "statut": "En attente" },
+      { "id": "ec4", "mois": 4, "montant": 4500, "dateEcheance": "2025-01-01", "statut": "En attente" }
+    ],
+    "paiements": [
+      { "id": "pay1", "montant": 4500, "datePaiement": "2024-10-01", "methode": "Virement" }
+    ]
+  },
+  {
+    "id": "cr2",
+    "artisanId": "u1",
+    "clientId": "u4",
+    "outilNom": "Porte Riad Sculptée",
+    "montant": 8500,
+    "duree": 2,
+    "dateDebut": "2024-09-15",
+    "dateFin": "2024-11-15",
+    "statut": "En cours",
+    "soldeRestant": 4250,
+    "echeances": [
+      { "id": "ec5", "mois": 1, "montant": 4250, "dateEcheance": "2024-10-15", "statut": "Paye" },
+      { "id": "ec6", "mois": 2, "montant": 4250, "dateEcheance": "2024-11-15", "statut": "En attente" }
+    ],
+    "paiements": [
+      { "id": "pay2", "montant": 4250, "datePaiement": "2024-10-15", "methode": "Espèces" }
+    ]
+  },
+  {
+    "id": "cr3",
+    "artisanId": "u1",
+    "clientId": "u5",
+    "outilNom": "Commode Cèdre",
+    "montant": 12000,
+    "duree": 3,
+    "dateDebut": "2024-09-20",
+    "dateFin": "2024-12-20",
+    "statut": "En cours",
+    "soldeRestant": 8000,
+    "echeances": [
+      { "id": "ec7", "mois": 1, "montant": 4000, "dateEcheance": "2024-10-20", "statut": "Paye" },
+      { "id": "ec8", "mois": 2, "montant": 4000, "dateEcheance": "2024-11-20", "statut": "En attente" },
+      { "id": "ec9", "mois": 3, "montant": 4000, "dateEcheance": "2024-12-20", "statut": "En attente" }
+    ],
+    "paiements": [
+      { "id": "pay3", "montant": 4000, "datePaiement": "2024-10-20", "methode": "Chèque" }
+    ]
+  },
+  {
+    "id": "cr4",
+    "artisanId": "u2",
+    "clientId": "u3",
+    "outilNom": "Plomberie Villa Anfa",
+    "montant": 35000,
+    "duree": 5,
+    "dateDebut": "2024-08-01",
+    "dateFin": "2025-01-01",
+    "statut": "En cours",
+    "soldeRestant": 21000,
+    "echeances": [
+      { "id": "ec10", "mois": 1, "montant": 7000, "dateEcheance": "2024-09-01", "statut": "Paye" },
+      { "id": "ec11", "mois": 2, "montant": 7000, "dateEcheance": "2024-10-01", "statut": "Paye" },
+      { "id": "ec12", "mois": 3, "montant": 7000, "dateEcheance": "2024-11-01", "statut": "En attente" },
+      { "id": "ec13", "mois": 4, "montant": 7000, "dateEcheance": "2024-12-01", "statut": "En attente" },
+      { "id": "ec14", "mois": 5, "montant": 7000, "dateEcheance": "2025-01-01", "statut": "En attente" }
+    ],
+    "paiements": [
+      { "id": "pay4", "montant": 7000, "datePaiement": "2024-09-01", "methode": "Virement" },
+      { "id": "pay5", "montant": 7000, "datePaiement": "2024-10-01", "methode": "Virement" }
+    ]
+  }
+]

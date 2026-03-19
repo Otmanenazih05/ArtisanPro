@@ -1,0 +1,203 @@
+[
+  {
+    "id": "p1",
+    "titre": "Table à manger Zellige Custom",
+    "description": "Fabrication d'une table à manger en bois de cèdre avec incrustation de zellige marocain pour une villa de luxe.",
+    "artisanId": "u1",
+    "clientId": "u3",
+    "montantTotal": 18000,
+    "dateDebut": "2024-09-01",
+    "dateFin": "2024-10-12",
+    "statut": "En cours",
+    "progression": 65,
+    "etapes": [
+      {
+        "id": "e1",
+        "titre": "Conception et plans",
+        "statut": "Termine",
+        "travaux": [
+          { "id": "t1", "titre": "Dessin des plans techniques", "statut": "Termine" },
+          { "id": "t2", "titre": "Validation du client", "statut": "Termine" }
+        ]
+      },
+      {
+        "id": "e2",
+        "titre": "Fabrication du plateau",
+        "statut": "En cours",
+        "travaux": [
+          { "id": "t3", "titre": "Découpe du bois de cèdre", "statut": "Termine" },
+          { "id": "t4", "titre": "Ponçage et finition", "statut": "En cours" }
+        ]
+      },
+      {
+        "id": "e3",
+        "titre": "Incrustation zellige",
+        "statut": "En attente",
+        "travaux": [
+          { "id": "t5", "titre": "Pose des carreaux de zellige", "statut": "En attente" },
+          { "id": "t6", "titre": "Jointoiement et vernissage", "statut": "En attente" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "titre": "Restauration Porte Riad",
+    "description": "Restauration complète d'une porte d'entrée en bois sculpté d'un riad à Marrakech, avec dorure et vernis traditionnel.",
+    "artisanId": "u1",
+    "clientId": "u4",
+    "montantTotal": 8500,
+    "dateDebut": "2024-09-15",
+    "dateFin": "2024-10-15",
+    "statut": "En cours",
+    "progression": 15,
+    "etapes": [
+      {
+        "id": "e4",
+        "titre": "Diagnostic et devis",
+        "statut": "Termine",
+        "travaux": [
+          { "id": "t7", "titre": "Évaluation de l'état de la porte", "statut": "Termine" },
+          { "id": "t8", "titre": "Devis détaillé envoyé", "statut": "Termine" }
+        ]
+      },
+      {
+        "id": "e5",
+        "titre": "Travaux de restauration",
+        "statut": "En cours",
+        "travaux": [
+          { "id": "t9", "titre": "Décapage et nettoyage", "statut": "En cours" },
+          { "id": "t10", "titre": "Sculpture et réparation", "statut": "En attente" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "titre": "Commode Cèdre Sculpté",
+    "description": "Création d'une commode 6 tiroirs en cèdre sculpté avec motifs géométriques berbères.",
+    "artisanId": "u1",
+    "clientId": "u5",
+    "montantTotal": 12000,
+    "dateDebut": "2024-09-20",
+    "dateFin": "2024-10-18",
+    "statut": "En cours",
+    "progression": 40,
+    "etapes": [
+      {
+        "id": "e6",
+        "titre": "Préparation matériaux",
+        "statut": "Termine",
+        "travaux": [
+          { "id": "t11", "titre": "Achat du bois de cèdre", "statut": "Termine" },
+          { "id": "t12", "titre": "Séchage et traitement", "statut": "Termine" }
+        ]
+      },
+      {
+        "id": "e7",
+        "titre": "Fabrication structure",
+        "statut": "En cours",
+        "travaux": [
+          { "id": "t13", "titre": "Assemblage caisse principale", "statut": "Termine" },
+          { "id": "t14", "titre": "Fabrication des tiroirs", "statut": "En cours" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "titre": "Rénovation Villa Anfa",
+    "description": "Installation complète de plomberie pour une villa neuve à Casablanca, incluant salles de bain, cuisine et chauffage.",
+    "artisanId": "u2",
+    "clientId": "u3",
+    "montantTotal": 35000,
+    "dateDebut": "2024-08-01",
+    "dateFin": "2024-10-15",
+    "statut": "En cours",
+    "progression": 65,
+    "etapes": [
+      {
+        "id": "e8",
+        "titre": "Gros œuvre plomberie",
+        "statut": "Termine",
+        "travaux": [
+          { "id": "t15", "titre": "Tracé des canalisations", "statut": "Termine" },
+          { "id": "t16", "titre": "Pose des tuyaux PVC", "statut": "Termine" }
+        ]
+      },
+      {
+        "id": "e9",
+        "titre": "Installation sanitaires",
+        "statut": "En cours",
+        "travaux": [
+          { "id": "t17", "titre": "Pose des lavabos et WC", "statut": "En cours" },
+          { "id": "t18", "titre": "Installation douches et baignoires", "statut": "En attente" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p5",
+    "titre": "Installation Solaire Riad",
+    "description": "Installation d'un système de chauffe-eau solaire et panneaux photovoltaïques pour un riad de 12 chambres.",
+    "artisanId": "u2",
+    "clientId": "u4",
+    "montantTotal": 22000,
+    "dateDebut": "2024-09-10",
+    "dateFin": "2024-11-05",
+    "statut": "En cours",
+    "progression": 20,
+    "etapes": [
+      {
+        "id": "e10",
+        "titre": "Étude technique",
+        "statut": "Termine",
+        "travaux": [
+          { "id": "t19", "titre": "Audit énergétique", "statut": "Termine" },
+          { "id": "t20", "titre": "Plan d'installation", "statut": "Termine" }
+        ]
+      },
+      {
+        "id": "e11",
+        "titre": "Installation panneaux",
+        "statut": "En cours",
+        "travaux": [
+          { "id": "t21", "titre": "Fixation structure toiture", "statut": "En cours" },
+          { "id": "t22", "titre": "Pose des panneaux solaires", "statut": "En attente" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "titre": "Menuiserie Appartement Gauthier",
+    "description": "Réalisation de placards encastrés, bibliothèques et habillage de portes pour un appartement haussmannien.",
+    "artisanId": "u2",
+    "clientId": "u3",
+    "montantTotal": 15000,
+    "dateDebut": "2024-07-01",
+    "dateFin": "2024-09-28",
+    "statut": "Termine",
+    "progression": 100,
+    "etapes": [
+      {
+        "id": "e12",
+        "titre": "Mesures et plans",
+        "statut": "Termine",
+        "travaux": [
+          { "id": "t23", "titre": "Prise de mesures sur site", "statut": "Termine" },
+          { "id": "t24", "titre": "Validation des plans 3D", "statut": "Termine" }
+        ]
+      },
+      {
+        "id": "e13",
+        "titre": "Fabrication et pose",
+        "statut": "Termine",
+        "travaux": [
+          { "id": "t25", "titre": "Fabrication en atelier", "statut": "Termine" },
+          { "id": "t26", "titre": "Pose et finitions sur site", "statut": "Termine" }
+        ]
+      }
+    ]
+  }
+]

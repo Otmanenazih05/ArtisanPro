@@ -1,0 +1,76 @@
+[
+  {
+    "id": "u1",
+    "nom": "Ahmed El Fassi",
+    "email": "ahmed.elfassi@artisanpro.ma",
+    "password": "password123",
+    "telephone": "+212661234567",
+    "role": "artisan",
+    "statut": "valide",
+    "specialite": "Menuisier Ébéniste",
+    "biographie": "Artisan menuisier avec plus de 15 ans d'expérience dans la fabrication de meubles en bois massif et la restauration de pièces anciennes. Spécialisé dans le style marocain traditionnel.",
+    "photoProfi": "https://placehold.co/80x80/1B6B72/white?text=AF",
+    "nombreProjets": 24,
+    "ville": "Beni Mellal"
+  },
+  {
+    "id": "u2",
+    "nom": "Youssef El Amrani",
+    "email": "youssef.elamrani@artisanpro.ma",
+    "password": "password123",
+    "telephone": "+212662345678",
+    "role": "artisan",
+    "statut": "valide",
+    "specialite": "Plombier",
+    "biographie": "Plombier certifié avec expertise en installation de systèmes de chauffage, climatisation et plomberie générale. Intervient aussi bien pour les particuliers que les professionnels.",
+    "photoProfi": "https://placehold.co/80x80/E07B39/white?text=YA",
+    "nombreProjets": 18,
+    "ville": "Casablanca"
+  },
+  {
+    "id": "u3",
+    "nom": "Karim Bennis",
+    "email": "karim.bennis@btp.ma",
+    "password": "password123",
+    "telephone": "+212663456789",
+    "role": "client",
+    "statut": "actif",
+    "adresse": "27 Rue Mohammed V, Beni Mellal",
+    "entreprise": "Entreprise BTP Bennis",
+    "ville": "Beni Mellal"
+  },
+  {
+    "id": "u4",
+    "nom": "Maison Salma",
+    "email": "contact@maisonsalma.ma",
+    "password": "password123",
+    "telephone": "+212664567890",
+    "role": "client",
+    "statut": "actif",
+    "adresse": "12 Avenue Hassan II, Marrakech",
+    "entreprise": "Maison Salma Déco",
+    "ville": "Marrakech"
+  },
+  {
+    "id": "u5",
+    "nom": "Dr. Khalid Alami",
+    "email": "khalid.alami@gmail.com",
+    "password": "password123",
+    "telephone": "+212665678901",
+    "role": "client",
+    "statut": "actif",
+    "adresse": "5 Rue Ibn Sina, Rabat",
+    "entreprise": "",
+    "ville": "Rabat"
+  },
+  {
+    "id": "u6",
+    "nom": "Admin ArtisanPro",
+    "email": "admin@artisanpro.ma",
+    "password": "admin2024",
+    "telephone": "+212660000001",
+    "role": "admin",
+    "statut": "actif",
+    "ville": "Casablanca"
+  }
+]

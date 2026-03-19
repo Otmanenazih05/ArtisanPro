@@ -1,0 +1,138 @@
+[
+  {
+    "id": "tool1",
+    "artisanId": "u1",
+    "annonceTitre": "Raboteuse Électrique Bosch — Excellent état",
+    "annonceDescription": "Raboteuse électrique professionnelle Bosch GHO 26-82 D. Utilisée seulement 3 fois pour un chantier. Idéale pour menuisiers et charpentiers.",
+    "datePublication": "2024-09-28",
+    "vues": 142,
+    "annonceStatut": "Publie",
+    "outil": {
+      "nom": "Raboteuse Électrique Bosch GHO 26-82 D",
+      "prix": 1200,
+      "condition": "Bon etat",
+      "disponibilite": true,
+      "categorie": "Menuiserie"
+    },
+    "images": ["https://placehold.co/400x300/1B6B72/white?text=Raboteuse"]
+  },
+  {
+    "id": "tool2",
+    "artisanId": "u1",
+    "annonceTitre": "Ensemble Ciseaux à Bois Stanley — Neuf",
+    "annonceDescription": "Coffret de 6 ciseaux à bois Stanley FatMax, jamais utilisés. Acier chromé-vanadium, manches bi-matière antidérapants.",
+    "datePublication": "2024-10-01",
+    "vues": 89,
+    "annonceStatut": "Publie",
+    "outil": {
+      "nom": "Coffret Ciseaux à Bois Stanley FatMax x6",
+      "prix": 450,
+      "condition": "Neuf",
+      "disponibilite": true,
+      "categorie": "Menuiserie"
+    },
+    "images": ["https://placehold.co/400x300/E07B39/white?text=Ciseaux"]
+  },
+  {
+    "id": "tool3",
+    "artisanId": "u1",
+    "annonceTitre": "Fraiseuse Makita — Occasion",
+    "annonceDescription": "Fraiseuse Makita RT0701C 1-1/4 CV. Très bon état général, kit complet avec guide et accessoires. Vente pour renouvellement matériel.",
+    "datePublication": "2024-09-15",
+    "vues": 205,
+    "annonceStatut": "Publie",
+    "outil": {
+      "nom": "Fraiseuse Makita RT0701C",
+      "prix": 950,
+      "condition": "Bon etat",
+      "disponibilite": true,
+      "categorie": "Menuiserie"
+    },
+    "images": ["https://placehold.co/400x300/2D7D4F/white?text=Fraiseuse"]
+  },
+  {
+    "id": "tool4",
+    "artisanId": "u2",
+    "annonceTitre": "Coupe-tube Professionnel Rothenberger",
+    "annonceDescription": "Coupe-tube télescopique Rothenberger Rocut TC 42 pour cuivre et acier. Usage professionnel, très bon état.",
+    "datePublication": "2024-09-20",
+    "vues": 76,
+    "annonceStatut": "Publie",
+    "outil": {
+      "nom": "Coupe-tube Rothenberger Rocut TC 42",
+      "prix": 380,
+      "condition": "Bon etat",
+      "disponibilite": true,
+      "categorie": "Plomberie"
+    },
+    "images": ["https://placehold.co/400x300/1B6B72/white?text=CoupeTube"]
+  },
+  {
+    "id": "tool5",
+    "artisanId": "u2",
+    "annonceTitre": "Détecteur de Fuite Ultrason — Neuf",
+    "annonceDescription": "Détecteur de fuite ultrason numérique professionnel. Neuf, jamais utilisé sur chantier. Idéal pour localiser fuites cachées.",
+    "datePublication": "2024-10-03",
+    "vues": 134,
+    "annonceStatut": "Publie",
+    "outil": {
+      "nom": "Détecteur Fuite Ultrason Pro",
+      "prix": 1800,
+      "condition": "Neuf",
+      "disponibilite": true,
+      "categorie": "Plomberie"
+    },
+    "images": ["https://placehold.co/400x300/C68A15/white?text=Detecteur"]
+  },
+  {
+    "id": "tool6",
+    "artisanId": "u2",
+    "annonceTitre": "Sertisseuse Hydraulique Virax",
+    "annonceDescription": "Sertisseuse hydraulique Virax Viper EVO 3A pour raccords à sertir. Kit complet avec mâchoires V14-V16-V20-V26. Très bon état.",
+    "datePublication": "2024-08-28",
+    "vues": 91,
+    "annonceStatut": "Archive",
+    "outil": {
+      "nom": "Sertisseuse Virax Viper EVO 3A",
+      "prix": 2800,
+      "condition": "Bon etat",
+      "disponibilite": false,
+      "categorie": "Plomberie"
+    },
+    "images": ["https://placehold.co/400x300/6B6B63/white?text=Sertisseuse"]
+  },
+  {
+    "id": "tool7",
+    "artisanId": "u1",
+    "annonceTitre": "Ponceuse Orbitale Festool — Occasion",
+    "annonceDescription": "Ponceuse orbitale Festool ETS 125 REQ-Plus. Système d'aspiration intégré. Idéale pour finitions bois haute qualité. Usage léger.",
+    "datePublication": "2024-10-05",
+    "vues": 167,
+    "annonceStatut": "Publie",
+    "outil": {
+      "nom": "Ponceuse Orbitale Festool ETS 125",
+      "prix": 1500,
+      "condition": "Bon etat",
+      "disponibilite": true,
+      "categorie": "Menuiserie"
+    },
+    "images": ["https://placehold.co/400x300/1B6B72/white?text=Ponceuse"]
+  },
+  {
+    "id": "tool8",
+    "artisanId": "u2",
+    "annonceTitre": "Kit Multimètre Électrique Fluke",
+    "annonceDescription": "Multimètre numérique Fluke 117 avec pince ampèremétrique Fluke 323. Parfait état, accessoires complets. Vente urgente.",
+    "datePublication": "2024-10-08",
+    "vues": 52,
+    "annonceStatut": "Publie",
+    "outil": {
+      "nom": "Kit Multimètre Fluke 117 + Pince 323",
+      "prix": 2200,
+      "condition": "Bon etat",
+      "disponibilite": true,
+      "categorie": "Electricite"
+    },
+    "images": ["https://placehold.co/400x300/E07B39/white?text=Multimetre"]
+  }
+]

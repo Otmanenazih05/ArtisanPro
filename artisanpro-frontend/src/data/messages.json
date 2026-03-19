@@ -1,0 +1,29 @@
+[
+  {
+    "id": "conv1",
+    "participants": ["u1", "u3"],
+    "messages": [
+      { "id": "m1", "senderId": "u3", "contenu": "Bonjour Ahmed, j'ai envoyé le devis mis à jour ce matin.", "timestamp": "2024-10-09T14:30:00" },
+      { "id": "m2", "senderId": "u1", "contenu": "Parfait Karim, je l'ai bien reçu. Je vous confirme le démarrage lundi.", "timestamp": "2024-10-09T15:10:00" },
+      { "id": "m3", "senderId": "u3", "contenu": "Excellent! N'oubliez pas les échantillons de zellige.", "timestamp": "2024-10-09T15:45:00" }
+    ]
+  },
+  {
+    "id": "conv2",
+    "participants": ["u1", "u5"],
+    "messages": [
+      { "id": "m4", "senderId": "u5", "contenu": "Les finitions sont prêtes pour inspection demain?", "timestamp": "2024-10-08T09:00:00" },
+      { "id": "m5", "senderId": "u1", "contenu": "Oui docteur, je serai là à 10h avec les échantillons de vernis.", "timestamp": "2024-10-08T09:20:00" },
+      { "id": "m6", "senderId": "u5", "contenu": "Très bien, à demain.", "timestamp": "2024-10-08T09:25:00" }
+    ]
+  },
+  {
+    "id": "conv3",
+    "participants": ["u2", "u3"],
+    "messages": [
+      { "id": "m7", "senderId": "u2", "contenu": "Karim, le problème de pression est résolu. Tout fonctionne normalement.", "timestamp": "2024-10-07T16:00:00" },
+      { "id": "m8", "senderId": "u3", "contenu": "Merci Youssef! Je vérifie ce soir et je vous rappelle.", "timestamp": "2024-10-07T17:00:00" },
+      { "id": "m9", "senderId": "u3", "contenu": "J'ai vérifié, impeccable. Pouvez-vous passer demain pour la salle de bain du RDC?", "timestamp": "2024-10-07T20:30:00" }
+    ]
+  }
+]
