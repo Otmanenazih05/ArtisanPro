@@ -58,7 +58,7 @@ export default function AppRouter() {
         {/* Profile */}
         <Route path="/profile" element={<Profile />} />
 
-        {/* Projects — specific before dynamic */}
+        {/* Projects — specific before dynamic; in React Router v6 routes are exact by default */}
         <Route path="/projects" element={<ProjectsList />} />
         <Route path="/projects/create" element={<CreateProject />} />
         <Route path="/projects/:id/stages" element={<StageManager />} />
